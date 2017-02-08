@@ -21,8 +21,8 @@ There are 3 types of actions that spade recognizes.  Those are:
 * erase
 
 **insert** is an action of inserting data.  *data* field in a change carries is
-data that is being inserted.  Example: "\x00\x08\x0f" **insert** of bytes
-"\x01\x02" at position 1 gives us result "\x00\x01\x02\x08\x0f".
+data that is being inserted.  Example: "\x00\x08\x0f" insert of bytes "\x01\x02"
+at position 1 gives us result "\x00\x01\x02\x08\x0f".
 
 **replace** is an action of replacing data with another data.  The data carried
 in a change is bit-difference (xor) between data that was there and new data
@@ -34,5 +34,5 @@ of file* - *length of data replaced*.  Replace data may not be longer than
 boundaries: "\x00\x01" with "\x01\x00" at *position 1*.
 
 **erase** is an action of erasing data.  It acts pretty much as **insert**, but
-reversed, but *data* field for **erase** carries data that has been removed
-instead of inserted.
+reversed, but *data* field for erase carries data that has been removed instead
+of inserted.
