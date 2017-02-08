@@ -28,8 +28,8 @@ at position 1 gives us result "\x00\x01\x02\x08\x0f".
 in a change is bit-difference (xor) between data that was there and new data
 that has been put.  Position change happened at may not be further than *length
 of file* - *length of data replaced*.  Replace data may not be longer than
-*length of file* it is being applied to.  Example: "\x03" **replace** with
-"\x01" yields us *data* "\x02" (xor between 3 and 1).  Replacing "\x00\x01" with
+*length of file* it is being applied to.  Example: "\x03" replace with "\x01"
+yields us *data* "\x02" (xor between 3 and 1).  Replacing "\x00\x01" with
 "\x00\x01\x02" is illegal and so is an attempt to replace anything beyond file
 boundaries: "\x00\x01" with "\x01\x00" at *position 1*.
 
